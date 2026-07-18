@@ -114,3 +114,21 @@ See [API_DOCUMENTATION.md](./API_DOCUMENTATION.md) for full endpoint details.
   cookie by the backend for defense in depth.
 - Deleting an employee automatically reassigns their direct reports to that
   employee's own manager, avoiding orphaned reporting chains.
+
+
+## Screenshots
+
+### Login Page
+![Login](./screenshots//Loginpage.png)
+
+### Dashboard
+![Dashboard](./screenshots/dashboardpage.png)
+
+### Employees List
+![Employees](./screenshots/employeepage.png)
+
+### Add Employee
+![Add Employee](./screenshots/chartpage.png)
+
+### Organization Chart
+![Organization Chart](./screenshots/profilepage.png)
